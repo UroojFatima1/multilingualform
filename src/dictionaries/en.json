@@ -1,0 +1,14 @@
+{
+    "title": "Welcome to Code Bash Juniors",
+    "form.heading": "Register Now",
+    "form.name": "Full Name",
+    "form.email": "Email Address",
+    "form.password": "Password",
+    "form.confirm": "Confirm Password",
+    "form.file": "Upload a File",
+    "form.choose": "Choose File",
+    "form.noFile": "No file chosen",
+    "form.success": "File uploaded: {fileName}",
+    "form.error": "Upload failed",
+    "form.submit": "Register"
+}

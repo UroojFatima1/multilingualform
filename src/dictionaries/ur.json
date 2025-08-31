@@ -1,0 +1,14 @@
+{
+    "title": "کوڈ باش جونیئرز میں خوش آمدید",
+    "form.heading": "رجسٹریشن کریں",
+    "form.name": "نام",
+    "form.email": "ای میل",
+    "form.password": "پاس ورڈ",
+    "form.confirm": "پاس ورڈ کی تصدیق کریں",
+    "form.file": "فائل اپ لوڈ کریں",
+    "form.choose": "فائل منتخب کریں",
+    "form.noFile": "کوئی فائل منتخب نہیں کی گئی",
+    "form.success": "فائل اپ لوڈ ہوگئی: {fileName}",
+    "form.error": "اپ لوڈ ناکام ہوگیا",
+    "form.submit": "رجسٹر کریں"
+}

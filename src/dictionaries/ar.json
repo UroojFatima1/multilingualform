@@ -1,0 +1,14 @@
+{
+    "title": "مرحباً بكم في كود باش جونيورز",
+    "form.heading": "سجّل الآن",
+    "form.name": "الاسم الكامل",
+    "form.email": "البريد الإلكتروني",
+    "form.password": "كلمة المرور",
+    "form.confirm": "تأكيد كلمة المرور",
+    "form.file": "رفع ملف",
+    "form.choose": "اختر ملف",
+    "form.noFile": "لم يتم اختيار أي ملف",
+    "form.success": "تم رفع الملف: {fileName}",
+    "form.error": "فشل الرفع",
+    "form.submit": "تسجيل"
+}
